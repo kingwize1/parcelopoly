@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T15:43:30.535Z",
- "total": 7747,
+ "generatedAt": "2026-12-27T16:15:20.552Z",
+ "total": 7467,
  "sources": [
   {
    "key": "chicago",
@@ -8,7 +8,7 @@
    "url": "https://data.cityofchicago.org/d/ydr8-5enu",
    "coverage": "Chicago, IL (Cook County)",
    "ok": true,
-   "count": 696
+   "count": 680
   },
   {
    "key": "austin",
@@ -16,7 +16,7 @@
    "url": "https://data.austintexas.gov/d/3syk-w9eu",
    "coverage": "Austin, TX (Travis County)",
    "ok": true,
-   "count": 896
+   "count": 882
   },
   {
    "key": "nyc-permits",
@@ -32,7 +32,7 @@
    "url": "https://data.cityofnewyork.us/d/w9ak-ipjd",
    "coverage": "New York City, NY (5 counties)",
    "ok": true,
-   "count": 1783
+   "count": 1531
   },
   {
    "key": "nyc-zap",
@@ -64,7 +64,7 @@
    "url": "https://data.lacity.org/d/gwh9-jnip",
    "coverage": "Los Angeles, CA (LA County)",
    "ok": true,
-   "count": 1215
+   "count": 1212
   }
  ]
 }
